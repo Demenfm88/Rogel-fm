@@ -112,9 +112,112 @@ Radio Online • Media Informasi dan Hiburan
 
 </header>
 
-<div class="cstrEmbed" data-type="newStreamPlayer" data-publicToken="31a27733-74a7-4f58-9f98-7f7b857b3701" data-theme="light" data-color="2B8FDD" data-channelId="" data-rendered="false">
-<a href="https://www.caster.fm">Shoutcast Hosting</a> <a href="https://www.caster.fm">Stream Hosting</a> <a href="https://www.caster.fm">Radio Server Hosting</a></div>
-<script src="//cdn.cloud.caster.fm//widgets/embed.js"></script>
+<!-- JUDUL PLAYER -->
+<div class="listen-title">
+  <div class="listen-line"></div>
+  <div class="listen-text">ᴅᴇɴɢᴀʀᴋᴀɴ 𝙍𝙊𝙂𝙀𝙇 𝙁𝙈 </div>
+  <div class="listen-line"></div>
+</div>
+
+<!-- FRAME PLAYER DEMEN FM -->
+<div class="player-frame">
+
+  <div class="player-header">
+    <span class="live-dot"></span>
+    <span>LIVE STREAMING</span>
+  </div>
+
+  <div class="player-content">
+    <div class="cstrEmbed"
+      data-type="newStreamPlayer"
+      data-publicToken="31a27733-74a7-4f58-9f98-7f7b857b3701"
+      data-theme="light"
+      data-color="2B8FDD"
+      data-channelId=""
+      data-rendered="false">
+
+      <a href="https://www.caster.fm">Shoutcast Hosting</a>
+      <a href="https://www.caster.fm">Stream Hosting</a>
+      <a href="https://www.caster.fm">Radio Server Hosting</a>
+    </div>
+  </div>
+
+  <div class="player-footer">
+    ʀᴏɢᴇʟ ғᴍ • RADIONYA CILACAP
+  </div>
+</div>
+
+<style>
+.listen-title {
+  max-width:390px;
+  margin:25px auto 12px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+}
+.listen-text {
+  color:#FFD84D;
+  font-size:17px;
+  font-weight:bold;
+  letter-spacing:2px;
+  white-space:nowrap;
+  text-shadow:0 2px 8px #0006;
+}
+.listen-line {
+  height:1px;
+  flex:1;
+  background:linear-gradient(90deg,transparent,#FFD84D);
+}
+.listen-line:last-child {
+  background:linear-gradient(90deg,#FFD84D,transparent);
+}
+.player-frame {
+  max-width:390px;
+  width:100%;
+  margin:0 auto 20px;
+  padding:15px;
+  background:linear-gradient(145deg,#071b36,#123e65);
+  border:1px solid #2B8FDD;
+  border-radius:20px;
+  box-shadow:0 8px 25px #0005;
+  box-sizing:border-box;
+}
+.player-header {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  color:white;
+  font-size:12px;
+  font-weight:bold;
+  letter-spacing:2px;
+  margin-bottom:13px;
+}
+.live-dot {
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  background:#ff3434;
+  box-shadow:0 0 10px #ff3434;
+}
+.player-content {
+  background:white;
+  border-radius:13px;
+  padding:10px;
+  min-height:85px;
+  overflow:hidden;
+}
+.player-footer {
+  text-align:center;
+  color:#b8d9f3;
+  font-size:10px;
+  letter-spacing:1px;
+  margin-top:13px;
+}
+</style>
+
+<script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
 
 
 </body>
