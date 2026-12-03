@@ -120,25 +120,23 @@ Radio Online • Media Informasi dan Hiburan
 </div>
 
 <!-- FRAME PLAYER DEMEN FM -->
-<div class="player-frame">
 
-  <div class="player-header">
-    <span class="live-dot"></span>
-    <span>𝙇𝙄𝙑𝙀 𝙍𝙊𝙂𝙀𝙇 𝙁𝙈</span>
-  </div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const tryAutoPlay = () => {
+    const frame = document.querySelector(
+      ".cstrEmbed iframe"
+    );
 
-  <div class="player-content">
-    <div class="cstrEmbed"
-      data-type="newStreamPlayer"
-      data-publicToken="31a27733-74a7-4f58-9f98-7f7b857b3701"
-      data-theme="light"
-      data-color="2B8FDD"
-      data-channelId=""
-      data-rendered="false">
+    if (frame) {
+      frame.setAttribute("allow", "autoplay");
+    }
+  };
 
-      <a href="https://www.caster.fm">Shoutcast Hosting</a>
-      <a href="https://www.caster.fm">Stream Hosting</a>
-      <a href="https://www.caster.fm">Radio Server Hosting</a>
+  tryAutoPlay();
+});
+</script>
+
     </div>
   </div>
 
